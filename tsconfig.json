@@ -1,0 +1,9 @@
+{
+  "files": ["lazy.load.ts"],
+  "compilerOptions": {
+    "target": "ESNext",
+    "removeComments": true,
+    "strict": true,
+    "lib": ["ESNext", "DOM"]
+  }
+}
